@@ -13,14 +13,14 @@ To build the main program is necessary two classes:
 
 ## Compilation
 ### Clone the repository
-First of all it's necessary to clone the repository. So, in your terminal:
+First of all it's necessary to clone the repository. So in your terminal:
 ```
 $ git clone https://github.com/reroman/CPP-PluginApp.git
 $ cd CPP-PluginApp
 ```
 
 ### Compiling with cmake
-It's a good idea build the project in a different folder, so, let's create it and then execute cmake:
+It's a good idea build the project in a different folder, so let's create it and then execute cmake:
 ```
 $ mkdir build
 $ cd build
